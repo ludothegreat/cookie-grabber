@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Cookie Grabber",
+  "version": "1.0",
+  "description": "Copy cookies for the current site to clipboard in JSON format.",
+  "permissions": ["cookies", "activeTab", "<all_urls>"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cookie-grabber@local"
+    }
+  },
+  "browser_action": {
+    "default_popup": "popup.html"
+  }
+}
